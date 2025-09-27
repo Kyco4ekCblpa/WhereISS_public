@@ -1,0 +1,11 @@
+.google-map {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+
+@media (max-width: 768px) {
+    .app-grid {
+        grid-column: 1;
+        grid-row: 2;
+    }
+}
